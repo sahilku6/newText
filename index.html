@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Utils</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Text<span>Utils</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#preview">Preview</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="toggle-wrapper">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider"></span>
+      </label>
+      <span class="toggle-label">Dark Mode</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card main-card">
+      <h1>Enter the text to analyze</h1>
+      <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+
+      <div class="button-row">
+        <button onclick="toUppercase()">UPPERCASE</button>
+        <button onclick="toLowercase()">lowercase</button>
+        <button onclick="toSentenceCase()">Sentence case</button>
+        <button onclick="reverseText()">Reverse</button>
+        <button onclick="removeSpaces()">Remove extra spaces</button>
+        <button onclick="encodeBase64()">Encode Base64</button>
+      </div>
+
+      <div class="button-row">
+        <button onclick="extractNumbers()">Extract numbers</button>
+        <button onclick="extractLinks()">Extract links</button>
+        <button onclick="copyText()">Copy text</button>
+        <button onclick="clearText()" class="danger">Clear</button>
+      </div>
+    </section>
+
+    <section id="features" class="card info-card">
+      <h2>Your Text Summary</h2>
+      <ul class="summary-list">
+        <li><span id="wordCount">0</span> words</li>
+        <li><span id="charCount">0</span> characters</li>
+        <li><span id="sentenceCount">0</span> sentences</li>
+        <li><span id="questionCount">0</span> questions</li>
+        <li><span id="exclaimCount">0</span> exclamations</li>
+        <li><span id="readTime">0</span> minutes read</li>
+      </ul>
+    </section>
+
+    <section id="preview" class="card info-card">
+      <h2>Preview</h2>
+      <p id="previewText" class="preview-empty">Nothing to preview yet...</p>
+    </section>
+
+    <section id="about" class="card about-card">
+      <h2>About TextUtils</h2>
+      <p>
+        TextUtils is a simple text toolbox you can use to quickly transform and
+        analyze any text. Convert case, clean whitespace, extract numbers or links,
+        and see a live summary of your content.
+      </p>
+      <p>
+        This version is completely static: just HTML, CSS, and JavaScript – perfect
+        for hosting on Nginx, S3, or any static server.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Made with <span>❤</span> for learning DevOps & Web.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
